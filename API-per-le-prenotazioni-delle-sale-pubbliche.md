@@ -1,24 +1,23 @@
 # Elenco sale
-Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistena su cui è possibile effettuare una prenotazione
+Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistema su cui è possibile effettuare una prenotazione
 #### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations`
-
 #### Resource Info
 | Response format | JSON |
 |---|---|
 | Requires authentication? | Yes (Basic Auth)  |
 
-
 # Inserimento sala
+Inserisce una sala pubblica o un'attrezzatura nel sistema
 #### Resource URL 
 `POST /api/booking/v1/sala_pubblica/locations`
-
 #### Resource Info
 | Response format | JSON |
 |---|---|
 | Requires authentication? | Yes (Basic Auth)  |
 
 # Informazioni sulla sala
+Restituisce le informazioni su una sala pubblica o un'attrezzatura presente nel sistema 
 #### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations/$Id`
 
