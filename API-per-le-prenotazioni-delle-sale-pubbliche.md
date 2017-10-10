@@ -1,63 +1,145 @@
-### Elenco sale
-
+# Elenco sale
+Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistena su cui è possibile effettuare una prenotazione
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations`
 
-### Inserimento sala
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+
+# Inserimento sala
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/locations`
 
-### Informazioni sulla sala
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Informazioni sulla sala
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations/$Id`
 
-### Sale disponibili per giorno (dalle ore alle ore)
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Sale disponibili per giorno (dalle ore alle ore)
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations/availability/$Day/$From/$To`
 
-### Disponibilità della sala per giorno (dalle ore alle ore)
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Disponibilità della sala per giorno (dalle ore alle ore)
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations/$Id/availability/$Day/$From/$To`
 
-### Slot occupati per sala per periodo
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Slot occupati per sala per periodo
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/locations/$Id/busy/$From/$To[?showAvailableSlots=true]`
 
-### Inserimento prenotazione
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Inserimento prenotazione
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking`
 
-### Lista prenotazioni
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Lista prenotazioni
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/booking[?status=<status-identifier>]`
 
-### Dettaglio prenotazione
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Dettaglio prenotazione
+#### Resource URL 
 `GET /api/booking/v1/sala_pubblica/booking/$Id`
 
-### Inserimento di un commento alla prenotazione
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Inserimento di un commento alla prenotazione
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/comment`
 
-### Conferma della disponibilità ed eventuale gestione del costo
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Conferma della disponibilità ed eventuale gestione del costo
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/available`
 
-### Diniego della disponibilià
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Diniego della disponibilià
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/deny`
 
-### Approvazione prenotazione
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Approvazione prenotazione
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/approve`
 
-### Annullamento prenotazione
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Annullamento prenotazione
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/expire`
 
-### Conclusione positiva prenotazione (restituzione caparra)
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Conclusione positiva prenotazione (restituzione caparra)
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/success`
 
-### Conclusione negativa prenotazione (diniego caparra)
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
 
+# Conclusione negativa prenotazione (diniego caparra)
+#### Resource URL 
 `POST /api/booking/v1/sala_pubblica/booking/$Id/fail`
+
+#### Resource Info
+| Response format | JSON |
+|---|---|
+| Requires authentication? | Yes (Basic Auth)  |
