@@ -1,1 +1,1 @@
-Welcome to the openpa_booking wiki!
+OpenPa Booking è un'estensione di OpenPA per la gestione di prenotazioni
