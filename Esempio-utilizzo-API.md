@@ -47,6 +47,11 @@ curl --request POST \
 }'
 ```
 
+Risposta:
+```json
+{"result":{"message":"success","method":"create","content":{"metadata":{"id":6874,"remoteId":"4f9c2e18b84b7cc0bed6f45b7d00076a","mainNodeId":5965,"ownerId":6778,"ownerName":{"ita-IT":"Utilizzatore Demo "},"classIdentifier":"prenotazione_sala","published":"2017-10-11T12:24:06+02:00","modified":"2017-10-11T12:24:06+02:00","languages":["ita-IT"],"name":{"ita-IT":"Prenotazione Domenica, 15 Ottobre 2017 10:00:00 Domenica, 15 Ottobre 2017 12:00:00"},"bookingState":"booking.in_attesa_di_approvazione"},"data":{"ita-IT":{"purposeDescription":"<p>Riunione di condominio<\/p>","userType":"Fascia C","association":[],"start":"2017-10-15T10:00:00+02:00","end":"2017-10-15T12:00:00+02:00","recipientsDescription":null,"location":[{"id":6719,"remoteId":"5025a11a99752e29ce4e21e2cdb0cc60","classIdentifier":"sala_pubblica","class":"http:\/\/demo.prenotazioni.opencontent.it\/api\/booking\/v1\/booking\/sala_pubblica","languages":["ita-IT"],"name":{"ita-IT":"Sala della Torre Romana"},"link":"http:\/\/demo.prenotazioni.opencontent.it\/api\/booking\/v1\/booking\/read\/6719"}],"patronageRequired":0,"communicationServicesRequired":0,"isSubRequest":0,"price":{"value":40,"vat_id":1,"is_vat_included":1}}}}}}
+```
+
 Ricava dal SuccessMessage l'id di prenotazione: 6874
 Aggiunge un commento alla prenotazione:
 
@@ -59,10 +64,9 @@ curl --request POST \
 	"message": "Ecco qui un commento"
 }'
 ```
-
 Risposta:
 ```json
-{"result":{"message":"success","method":"create","content":{"metadata":{"id":6874,"remoteId":"4f9c2e18b84b7cc0bed6f45b7d00076a","mainNodeId":5965,"ownerId":6778,"ownerName":{"ita-IT":"Utilizzatore Demo "},"classIdentifier":"prenotazione_sala","published":"2017-10-11T12:24:06+02:00","modified":"2017-10-11T12:24:06+02:00","languages":["ita-IT"],"name":{"ita-IT":"Prenotazione Domenica, 15 Ottobre 2017 10:00:00 Domenica, 15 Ottobre 2017 12:00:00"},"bookingState":"booking.in_attesa_di_approvazione"},"data":{"ita-IT":{"purposeDescription":"<p>Riunione di condominio<\/p>","userType":"Fascia C","association":[],"start":"2017-10-15T10:00:00+02:00","end":"2017-10-15T12:00:00+02:00","recipientsDescription":null,"location":[{"id":6719,"remoteId":"5025a11a99752e29ce4e21e2cdb0cc60","classIdentifier":"sala_pubblica","class":"http:\/\/demo.prenotazioni.opencontent.it\/api\/booking\/v1\/booking\/sala_pubblica","languages":["ita-IT"],"name":{"ita-IT":"Sala della Torre Romana"},"link":"http:\/\/demo.prenotazioni.opencontent.it\/api\/booking\/v1\/booking\/read\/6719"}],"patronageRequired":0,"communicationServicesRequired":0,"isSubRequest":0,"price":{"value":40,"vat_id":1,"is_vat_included":1}}}}}}
+{"message":"success","method":"update"}
 ```
 
 Decide poi di annullare la prenotazione:
