@@ -1,3 +1,7 @@
+* [Risorse disponibili](#risorse)
+* [Tipologie di oggetti](#tipologie-di-oggetti)
+* [Stati della prenotazione](#stati-prenotazione)
+
 # Risorse
 Tutte le risorse utilizzano il **JSON** come formato di richiesta e di risposta e richiedono autenticazione **Basic Auth**
 
