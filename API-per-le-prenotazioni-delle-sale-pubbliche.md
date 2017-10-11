@@ -18,7 +18,7 @@
   * [Conclusione negativa prenotazione](#conclusione-negativa-prenotazione-diniego-caparra)
 * [Tipologie di oggetti](#tipologie-di-oggetti)
 * [Stati della prenotazione](#stati-prenotazione)
-
+* [Esempio di utilizzo](/OpencontentCoop/openpa_booking/wiki/Esempio-utilizzo-API)
 # Risorse
 Tutte le risorse utilizzano il **JSON** come formato di richiesta e di risposta e richiedono autenticazione **Basic Auth**
 
