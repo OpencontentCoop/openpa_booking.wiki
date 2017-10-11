@@ -299,6 +299,16 @@ Response:
 }
 ```
 ## AvailabilityResult
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| result.request     | object        | Informazioni sulla richiesta |
+| result.geojson          | AvailabilityGeoJson](#availabilitygeojson)        | GeoJson FeatureCollection     |
+| result.locations         | [AvailabilityLocation](#availabilitylocation)         | Locations trovate  |
+
+#### AvailabilityGeoJson
+
+
+#### AvailabilityLocation
 
 ## SlotBusy
 
