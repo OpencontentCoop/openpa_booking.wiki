@@ -256,9 +256,38 @@ curl --request POST \
 
 
 ## SuccessMessage
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| result.message     | string        | Messaggio (success) |
+| result.method         | string       | Metodo applicato (create, update)     |
+| result.content          | mixed        | Contenuto generato  |
+
 
 ## ErrorMessage
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| error_type     | string        | Tipologia dell'errore |
+| error_message         | string       | Descrizione dell'errore    |
 
+Request:
+```
+curl --request POST \
+  --url http://ala/api/booking/v1/sala_pubblica/locations \
+  --header 'authorization: Basic YWRtaW46Z2FicmljZWNlaw==' \
+  --header 'content-type: application/json' \
+  --data '{
+	"metadata": {
+		"classIdentifier": "sala_pubbbblica"
+	}
+}'
+```
+Response:
+```
+{
+    "error_type": "InvalidArgumentException",
+    "error_message": "Content 'sala_pubbbblica' not allowed"
+}
+```
 ## AvailabilityResult
 
 ## SlotBusy
