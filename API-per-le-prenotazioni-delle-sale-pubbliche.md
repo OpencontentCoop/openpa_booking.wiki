@@ -325,10 +325,52 @@ L'oggetto estende [Location](#location) aggiungendo i valori:
 
 
 ## SlotBusy
+| Identificatore| Tipo di dato  | Valore e descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| id     | int        | Id della risorsa Booking |
+| url     | string        | Link alla risorsa Booking |
+| type     | string        | 'booking' |
+| is_current_user_booking     | boolean        | Identifica se la risorsa appartiene all'utente corrente |
+| title     | string        | Nome dello stato |
+| status     | string        | Identificativo dello stato |
+| start     | Date ISO 8601     | Inizio prenotazione |
+| end     | Date ISO 8601     | Fine prenotazione |
 
 ## SlotAvailable
+| Identificatore| Tipo di dato  | Valore e descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| type     | string        | 'availability' |
+| start     | Date ISO 8601     | Inizio periodo prenotabile |
+| end     | Date ISO 8601     | Fine periodo prenotabile |
+
 
 ## Booking
+
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| metadata.id            | integer       | Id univoco del contenuto nel server API     |
+| metadata.remoteId      | string        | Id univoco del contenuto nel server API impostato dal redattore o dal processo di importazione automatica: per design la sua lunghezza non può superare i 100 caratteri     |
+| metadata.mainNodeId            | integer       | Id univoco del contenuto nell'alberatura del sito    |
+| metadata.ownerId            | integer       | Id univoco del creatore della risorsa    |
+| metadata.ownerName            | hash       | Array associativo del nome del creatore della risorsa per ciascuna traduzione disponibile   |
+| metadata.classIdentifier  | string       | Identificatore della classe di contenuto utilizzata dalla risorsa esposta     |
+| metadata.published            | Date ISO 8601   | Data di pubblicazione del contenuto     |
+| metadata.modified            | Date ISO 8601   | Data di ultima modifica del contenuto     |
+| metadata.languages            | array   | Array degli identificatori di lingua delle traduzioni disponibili della risorsa esposta     |
+| metadata.name | hash | Array associativo del nome della risorsa per ciascuna traduzione disponibile |
+| data.<language>.purposeDescription            | string  | Descrizione dello scopo della prenotazione     |
+| data.<language>.userType            | string  |  Identificativo della tipologia di utlizzatore secondo l'attributo `price_range` della location |
+| data.<language>.association            | array  |  Array di metadata di classe Associazione    |
+| data.<language>.start            | Date ISO 8601  |   Inizio periodo prenotato   |
+| data.<language>.end            | Date ISO 8601  |   Fine periodo prenotato   |
+| data.<language>.recipientsDescription            | string  |  Descrizione dei destinatari    |
+| data.<language>.location            |  object |  metadata Location    |
+| data.<language>.price            | object  |  Costo della sala    |
+| data.<language>.patronageRequired            | boolean  |   Richiesta di patrocinio   |
+| data.<language>.communicationServicesRequired            | boolean  |   Richiesta di servizi di comunicazione   |
+| data.<language>.isSubRequest            | boolean  |  True se la richiesta è stata inserita contestualmente ad un'altra richiesta   |
+| data.<language>.subRequests            |  array |  Se la richiesta è la richiesta principale sono qui esposti gli id delle risorse Booking inserite contestualmente |
+| data.<language>.parentRequest            | int  | Se la richiesta è stata inserita contestualmente ad un'altra richiesta, è qui esposto l'id della risorsa Booking principale     |
 
 ## BookingCreate
 
