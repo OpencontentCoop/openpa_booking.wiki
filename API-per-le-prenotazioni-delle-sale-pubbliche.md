@@ -434,3 +434,17 @@ curl --request POST \
 | Identificatore| Tipo di dato  | Descrizione                                 |
 |:------------- |:---------------|:-----------------------------------------|
 | price            | float       | Costo della prenotazione  (obbligatorio se Location utilizza la strategia di prezzo manuale) |
+
+
+# Stati prenotazione
+
+| Identificatore| Descrizione  |
+|:------------- |:---------------|
+| booking.in_attesa_di_approvazione            |    Prenotazione inserita dall'utente    |
+| booking.in_attesa_di_pagamento            |    Prenotazione accettata da operatore e in attesa del pagamento dell'utente    |
+| booking.in_attesa_di_verifica_pagamento            |  Pagamento effettuato dall'utente in attesa di essere validato da operatore      |
+| booking.confermato            |    Prenotazione effettuata, pagata e approvata    |
+| booking.rifiutato            |    Prenotazione rifiutata da operatore    |
+| booking.scaduto            |   Prenotazione annullata da utente o da operatore    |
+| booking.restituzione_ok            |   A utilizzo concluso della Location, viene restituita la caparra    |
+| booking.restituzione_ko            |   A utilizzo concluso della Location, non viene restituita la caparra     |
