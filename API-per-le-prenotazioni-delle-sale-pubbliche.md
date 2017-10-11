@@ -177,6 +177,85 @@ La risorsa Data espone il contenuto informativo del Content per ciascuna traduzi
 
 ## LocationCreate
 
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| metadata.classIdentifier     | string        | Tipo di contenuto (sala_pubblica o attrezzatura_sala) |
+| metadata.remoteId          | string (max 100)        | Id univoco remoto     |
+| data.`<language>`.*          | mixed        | Contenuto di ciascun attributo del contenuto     |
+
+Esempio in cURL:
+
+```
+curl --request POST \
+  --url http://ala/api/booking/v1/sala_pubblica/locations \
+  --header 'authorization: Basic YWRtaW46Z2FicmljZWNlaw==' \
+  --header 'content-type: application/json' \
+  --cookie eZSESSID=cc19dd0ee58408eff309453edb061daf \
+  --data '{
+	"metadata": {
+		"classIdentifier": "sala_pubblica",
+		"remoteId": "uniqueremoteid"
+	},
+	"data": {
+		"ita-IT": {
+			"titolo": "Aula Magna Pro Loco",
+			"indirizzo": "Via Mario Rossi n. 2",
+			"localita": "Trento",
+			"cap": "38122",
+			"referente": "Ufficio Servizi al Cittadino",
+			"telefono": "0464.123456",
+			"fax": "0464.123456",
+			"email": "proloco@example.com",
+			"destinazione_uso": "sala pubblica",
+			"descrizione": "<p>Il Comune concede l’utilizzo delle sale pubbliche comunali per attività di interesse pubblico e collettivo.<\/p><p><strong>L’aula magna potrà essere concessa a terzi richiedenti solo al di fuori dell’orario dell’attività scolastica.<\/strong><\/p><p><strong>Per l’utilizzo della struttura, l’Amministrazione Comunale, prima di rilasciare autorizzazione, dovrà ottenere parere favorevole da parte dell’Istituto.<\/strong><\/p><p>Possono ottenere la concessione della suddetta struttura i singoli Enti, Associazioni, Organismi e persone fisiche che perseguono le finalità sopraesposte.<\/p><p>Il Comune rilascia la concessione all’uso comunicando l’importo del rimborso, secondo le tariffe vigenti al momento della richiesta.<\/p><p>Come previsto dal Regolamento, la tariffa ridotta sarà applicata per attività di promozione culturale, sportiva e ricreativa.<\/p><p>La tariffa intera sarà applicata per attività promosse con scopo di lucro, propagandistico e partitico, nonché ad associazioni di categoria.<\/p><p>Nell’utilizzo delle strutture concesse dovranno essere osservate le seguenti disposizioni:<\/p><ul><li>uso corretto delle strutture e conservazione dell’ordine esistente;<\/li>\n\n<li>segnalazione immediata al responsabile della struttura di eventuali danni riscontrati o provocati;<\/li><li>limitazione stretta all’occupazione degli spazi concessi;<\/li><li>rispetto delle norme di convivenza civile ed in particolare della Legge 11.11.1975, n. 584.<\/li></ul>\n<p>Nel calendario on-line verranno evidenziati gli orari degli utilizzi già prenotati.<\/p>",
+			"numero_posti": "300",
+			"modalita_richiesta": "On line o cartacea presso l'\''Ufficio Servizi al Cittadino",
+			"costi": "<p>Si applicano le tariffe previste dalladelibera di Giunta Comunale <\/p><p><strong>periodo estivo<\/strong> (dal 15\/04 al 15\/10) tariffa intera € 40,00, tariffa ridotta € 20,00<\/p><p><strong>periodo invernale<\/strong> (dal 16\/10 al 14\/04) tariffa intera € 45,00, tariffa ridotta € 25,00<\/p>",
+			"gps": {
+				"latitude": 45.759113,
+				"longitude": 10.996377,
+				"address": "Trentino-Alto Adige, 38061, Italia"
+			},
+			"price": {
+				"value": 0,
+				"vat_id": 1,
+				"is_vat_included": 1
+			},
+			"manual_price": 0,
+			"opening_hours": [
+				{
+					"0": "",
+					"1": "07:00-22:00",
+					"2": "07:00-22:00",
+					"3": "07:00-22:00",
+					"4": "07:00-22:00",
+					"5": "14:00-22:00",
+					"6": "07:00-22:00"
+				}
+			],
+			"closing_days": [
+				{
+					"day": "25-12-2017"
+				}
+			],
+			"price_range": [
+				{
+					"identifier": "associazione",
+					"description": "Prezzo per le associzioni",
+					"price": "10"
+				},
+				{
+					"identifier": "privato",
+					"description": "Prezzo per il provato",
+					"price": "50"
+				}
+			]
+		}
+	}
+}'
+```
+
+
 ## SuccessMessage
 
 ## ErrorMessage
