@@ -302,13 +302,27 @@ Response:
 | Identificatore| Tipo di dato  | Descrizione                                 |
 |:------------- |:---------------|:--------------------------------------------|
 | result.request     | object        | Informazioni sulla richiesta |
-| result.geojson          | AvailabilityGeoJson](#availabilitygeojson)        | GeoJson FeatureCollection     |
-| result.locations         | [AvailabilityLocation](#availabilitylocation)         | Locations trovate  |
+| result.geojson          | [AvailabilityGeoJson](#availabilitygeojson)        | GeoJson FeatureCollection     |
+| result.locations         | array di [AvailabilityLocation](#availabilitylocation)      | Locations trovate  |
 
 #### AvailabilityGeoJson
-
+L'oggetto utilizza [GeoJSON](https://tools.ietf.org/html/rfc7946) popolando in `properties.location` l'oggetto [AvailabilityLocation](#availabilitylocation)
 
 #### AvailabilityLocation
+L'oggetto estende [Location](#location) aggiungendo i valori:
+
+| Identificatore| Tipo di dato  | Valore e descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| is_availability_request     | boolean        | true |
+| location_available     | boolean        | true |
+| location_self_booked     | int        | |
+| location_bookings     | int        | |
+| location_busy_level~~     | int        | |
+| ~~stuff_available~~     | boolean        | al momento non utilizzato |
+| ~~stuff_bookings~~     | int        | al momento non utilizzato |
+| ~~stuff_busy_level~~     | int        | al momento non utilizzato |
+| ~~stuff_global_busy_level~~     | int        | al momento non utilizzato |
+
 
 ## SlotBusy
 
