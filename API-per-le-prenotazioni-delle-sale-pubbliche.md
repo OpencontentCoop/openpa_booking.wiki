@@ -282,7 +282,7 @@ Esempio response:
 Esempio request errata:
 ```
 curl --request POST \
-  --url http://ala/api/booking/v1/sala_pubblica/locations \
+  --url http://<domain>/api/booking/v1/sala_pubblica/locations \
   --header 'authorization: Basic YWRtaW46Z2FicmljZWNlaw==' \
   --header 'content-type: application/json' \
   --data '{
@@ -359,7 +359,7 @@ L'oggetto estende [Location](#location) aggiungendo i valori:
 | metadata.languages            | array   | Array degli identificatori di lingua delle traduzioni disponibili della risorsa esposta     |
 | metadata.name | hash | Array associativo del nome della risorsa per ciascuna traduzione disponibile |
 | data.<language>.purposeDescription            | string  | Descrizione dello scopo della prenotazione     |
-| data.<language>.userType            | string  |  Identificativo della tipologia di utlizzatore secondo l'attributo `price_range` della location |
+| data.<language>.userType            | string  |  Identificativo della tipologia di utilizzatore secondo l'attributo `price_range` della location |
 | data.<language>.association            | array  |  Array di metadata di classe Associazione    |
 | data.<language>.start            | Date ISO 8601  |   Inizio periodo prenotato   |
 | data.<language>.end            | Date ISO 8601  |   Fine periodo prenotato   |
@@ -374,8 +374,63 @@ L'oggetto estende [Location](#location) aggiungendo i valori:
 
 ## BookingCreate
 
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| locationId            | integer       | Id univoco della risorsa Location  (obbligatorio)   |
+| dates            | array       | array di [DateTime](#date)   (obbligatorio)  |
+| purposeDescription            | string       | Descrizione dello scopo della prenotazione (obbligatorio)    |
+| userType            | string       | Identificativo della tipologia di utilizzatore secondo l'attributo `price_range` della location (obbligatorio se la Location utilizza la strategia di prezzo per tipologia di utilizzatore     |
+| associationId            | int       | Id del contenuto di tipo Associazione (facoltativo)    |
+| recipientsDescription          | string       | Descrizione dei destinatari (facoltativo)    |
+| patronageRequired          | boolean       | Richiesta di patrocinio (facoltativo)    |
+| communicationServicesRequired          | boolean       | Richiesta di servizi di comunicazione (facoltativo)    |
+
+#### DateTime
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| start            | integer       | Unix timestamp    |
+| end            | integer       | Unix timestamp    |
+
+Esempio di richiesta:
+```
+curl --request POST \
+  --url http://<domain>/api/booking/v1/sala_pubblica/booking \
+  --header 'authorization: Basic bHVjYUBvcGVuY29udGVudC5pdDp0ZXN0' \
+  --header 'content-type: application/json' \
+  --cookie eZSESSID=cc19dd0ee58408eff309453edb061daf \
+  --data '{
+	"locationId": 19051,
+	"purposeDescription": "Riunione di condominio",
+	"userType": "associazione",
+	"dates": [
+		{
+			"start": 1507970000,
+			"end": 1507975000
+		},
+		{
+			"start": 1507970000,
+			"end": 1507975000
+		},
+		{
+			"start": 1507970000,
+			"end": 1507975000
+		}
+	]
+}'
+```
 ## Message
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| author            | string       | Nome dell'autore |
+| created            |  Date ISO 8601       | Data di creazione |
+| message            | string       | Testo del commento |
 
 ## MessageCreate
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| message            | string       | Testo del commento (obbligatorio) |
 
 ## Price
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| price            | float       | Costo della prenotazione  (obbligatorio se Location utilizza la strategia di prezzo manuale) |
