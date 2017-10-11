@@ -147,6 +147,34 @@ Restituisce un [SuccessMessage](#successmessage) o un [ErrorMessage](#errormessa
 
 ## Location
 
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| [metadata](#metadata)      | object        | Rappresentazione dei metadati del contenuto |
+| [data](#data)          | object        | Rappresentazione dei dati del contenuto     |
+
+#### Metadata
+
+I metadati sono informazioni non riferibili al contentuto vero e proprio dell'oggetto ma al suo contesto. Attraverso i metadati è possibile raggiungere informazioni utiliu per la ricerca quali l'identificativo unico della risorsa, la classe di contenuto utilizzata, le date di pubblicazione e di modifica...
+
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:-----------------------------------------|
+| id            | integer       | Id univoco del contenuto nel server API     |
+| remoteId      | string        | Id univoco del contenuto nel server API impostato dal redattore o dal processo di importazione automatica: per design la sua lunghezza non può superare i 100 caratteri     |
+| mainNodeId            | integer       | Id univoco del contenuto nell'alberatura del sito    |
+| classIdentifier  | string       | Identificatore della classe di contenuto utilizzata dalla risorsa esposta     |
+| published            | Date ISO 8601   | Data di pubblicazione del contenuto     |
+| modified            | Date ISO 8601   | Data di ultima modifica del contenuto     |
+| languages            | array   | Array degli identificatori di lingua delle traduzioni disponibili della risorsa esposta     |
+| name | hash | Array associativo del nome della risorsa per ciascuna traduzione disponibile |
+
+#### Data
+
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| (Identificatore di lingua)      | object        | Rappresentazione degli attributi del contenuto |
+
+La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato. Si può accedere alla definizione di ciascun tipo di contenuto da  http://<dominio-dell-ente>/openpa/classes
+
 ## LocationCreate
 
 ## SuccessMessage
