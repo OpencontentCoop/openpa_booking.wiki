@@ -1,5 +1,5 @@
 # Risorse
-Tutte le risorse utilizzano il **JSON** come formato di risposta e richiedono autenticazione **Basic Auth**
+Tutte le risorse utilizzano il **JSON** come formato di richiesta e di risposta e richiedono autenticazione **Basic Auth**
 
 ## Elenco sale
 Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistema su cui è possibile effettuare una prenotazione
