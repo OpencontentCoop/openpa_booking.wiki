@@ -2,7 +2,7 @@
 * [Risorse disponibili](#risorse)
   * [Elenco delle sale e delle attrezzature](#elenco-sale)
   * [Inserimento di una sala o di una attrezzatura](#inserimento-nuova-sala)
-  * [Dettagio sala o attrezzatura](#informazioni-sulla-sala)
+  * [Dettaglio sala o attrezzatura](#informazioni-sulla-sala)
   * [Elenco disponibilità sale](#elenco-sale-disponibili-per-giorno-dalle-ore-alle-ore)
   * [Elenco disponibilità sala](#disponibilit%C3%A0-della-singola-sala-per-giorno-dalle-ore-alle-ore)
   * [Calendario prenotazioni](#slot-occupati-per-sala-per-periodo)
