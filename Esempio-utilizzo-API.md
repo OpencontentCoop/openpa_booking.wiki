@@ -1,4 +1,4 @@
-Demo utilizzatore controlla l'elenco delle sale a disposizione:
+L'utente utilizzatore controlla l'elenco delle sale a disposizione:
 
 ```
 curl --request GET \
