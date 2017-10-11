@@ -4,7 +4,7 @@ Tutte le risorse utilizzano il **JSON** come formato di risposta e richiedono au
 Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistema su cui è possibile effettuare una prenotazione
 #### `GET /api/booking/v1/sala_pubblica/locations`
 
-
+Restituisce un array di oggetti JSON di tipo [Location](#Location)
 
 # Inserimento sala
 Inserisce una sala pubblica o un'attrezzatura nel sistema
@@ -64,3 +64,6 @@ Restituisce le informazioni su una sala pubblica o un'attrezzatura presente nel 
 # Conclusione negativa prenotazione (diniego caparra)
 #### `POST /api/booking/v1/sala_pubblica/booking/$Id/fail`
 
+# Tipologie di oggetti
+
+#### Location
