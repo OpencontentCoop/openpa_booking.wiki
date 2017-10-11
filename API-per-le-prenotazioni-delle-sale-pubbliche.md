@@ -194,7 +194,7 @@ I metadati sono informazioni non riferibili al contentuto vero e proprio dell'og
 |:------------- |:---------------|:--------------------------------------------|
 | (Identificatore di lingua)      | object        | Rappresentazione degli attributi del contenuto |
 
-La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato. Si può accedere alla definizione di ciascun tipo di contenuto da  http://<dominio-dell-ente>/openpa/classes
+La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato. Si può accedere alla definizione di ciascun tipo di contenuto da  http://dominio-dell-ente/openpa/classes
 
 ## LocationCreate
 
