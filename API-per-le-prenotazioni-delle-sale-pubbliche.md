@@ -1,6 +1,9 @@
-# Elenco sale
+Tutte le risorse utilizzano il **JSON** come formato di risposta e richiedono autenticazione **Basic Auth**
+
+## Elenco sale
 Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistema su cui è possibile effettuare una prenotazione
 #### `GET /api/booking/v1/sala_pubblica/locations`
+
 
 
 # Inserimento sala
