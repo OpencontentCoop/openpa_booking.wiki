@@ -262,6 +262,16 @@ curl --request POST \
 | result.method         | string       | Metodo applicato (create, update)     |
 | result.content          | mixed        | Contenuto generato  |
 
+Esempio response:
+```
+{
+    "result": {
+        "message": "success",
+        "method": "update",
+        "content": { ... }
+    }
+}
+```
 
 ## ErrorMessage
 | Identificatore| Tipo di dato  | Descrizione                                 |
@@ -269,7 +279,7 @@ curl --request POST \
 | error_type     | string        | Tipologia dell'errore |
 | error_message         | string       | Descrizione dell'errore    |
 
-Request:
+Esempio request errata:
 ```
 curl --request POST \
   --url http://ala/api/booking/v1/sala_pubblica/locations \
