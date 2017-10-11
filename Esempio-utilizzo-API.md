@@ -54,11 +54,7 @@ Decide poi di annullare la prenotazione:
 curl --request POST \
   --url http://demo.prenotazioni.opencontent.it/api/booking/v1/sala_pubblica/booking/6874/expire \
   --header 'authorization: Basic ZGVtb191dGlsaXp6YXRvcmVAb3BlbmNvbnRlbnQuaXQ6ZGVtbw==' \
-  --header 'content-type: application/json' \
-  --cookie eZSESSID=4t8vb9gsrdljjdj3gjnbbefhk6 \
-  --data '{
-	"message": "Ecco qui un commento"
-}'
+  --header 'content-type: application/json''
 ```
 
 Url prenotazione: http://demo.prenotazioni.opencontent.it/openpa_booking/view/sala_pubblica/6874
