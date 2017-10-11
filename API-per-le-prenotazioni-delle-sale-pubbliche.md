@@ -187,10 +187,9 @@ Esempio in cURL:
 
 ```
 curl --request POST \
-  --url http://ala/api/booking/v1/sala_pubblica/locations \
+  --url http://<domain>/api/booking/v1/sala_pubblica/locations \
   --header 'authorization: Basic YWRtaW46Z2FicmljZWNlaw==' \
   --header 'content-type: application/json' \
-  --cookie eZSESSID=cc19dd0ee58408eff309453edb061daf \
   --data '{
 	"metadata": {
 		"classIdentifier": "sala_pubblica",
