@@ -20,7 +20,7 @@ Restituisce le informazioni su una sala pubblica o un'attrezzatura presente nel 
 
 Restituisce un oggetto [Location](#location) o un [ErrorMessage](#errormessage)
 
-## Sale disponibili per giorno (dalle ore alle ore)
+## Elenco sale disponibili per giorno (dalle ore alle ore)
 Restituisce le sale e le attrezzature che nel periodo indicato non hanno prenotazioni in stato `booking.confermato`
 #### `GET /api/booking/v1/sala_pubblica/locations/availability/$Day/$From/$To`
 | Parametro | Descrizione |
