@@ -338,7 +338,7 @@ L'oggetto estende [Location](#location) aggiungendo i valori:
 | location_available     | boolean        | true |
 | location_self_booked     | int        | |
 | location_bookings     | int        | |
-| location_busy_level~~     | int        | |
+| location_busy_level     | int        | |
 | ~~stuff_available~~     | boolean        | al momento non utilizzato |
 | ~~stuff_bookings~~     | int        | al momento non utilizzato |
 | ~~stuff_busy_level~~     | int        | al momento non utilizzato |
