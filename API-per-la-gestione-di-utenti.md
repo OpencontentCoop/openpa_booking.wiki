@@ -3,7 +3,7 @@
   * [Elenco delle sale e delle attrezzature](#elenco-sale)
   * [Inserimento di una sala o di una attrezzatura](#inserimento-nuova-sala)
 * [Tipologie di oggetti](#tipologie-di-oggetti)
-* [Richieste per utente](#richieste-per-utente)
+* [Richieste a nome di altri utenti](#richieste-alle-api-a-nome-di-un-altro-utente)
 
 # Risorse
 Tutte le risorse utilizzano il **JSON** come formato di richiesta e di risposta e richiedono autenticazione **Basic Auth**
