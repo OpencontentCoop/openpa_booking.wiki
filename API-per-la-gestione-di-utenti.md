@@ -44,7 +44,7 @@ Se l'utente loggato con Basic Auth ha i permessi di 'api super user' e esiste l'
 
 Ad esempio:
 
-#### 1) Autenticato come super user, richiedo le informazioni sull'utente `demo_utilizzatore@opencontent.it`:
+### 1) Autenticato come super user, richiedo le informazioni sull'utente `demo_utilizzatore@opencontent.it`:
 
 #### Request
 ```
@@ -53,7 +53,7 @@ curl --request GET \
   --header 'authorization: Basic XXxXxXXxxXXXXxXXXX=='
 ```
 
-### Response
+#### Response
 ```
 {
 	"id": 6778,
@@ -62,9 +62,9 @@ curl --request GET \
 }
 ```
 
-#### 2) Autenticato come super user, richiedo a nome di `demo_utilizzatore@opencontent.it` (di cui ho ricavato l'id nella richiesta precedente) la lista delle prenotazioni:
+### 2) Autenticato come super user, richiedo a nome di `demo_utilizzatore@opencontent.it` (di cui ho ricavato l'id nella richiesta precedente) la lista delle prenotazioni:
 
-### Request
+#### Request
 ```
 curl --request GET \
   --url http://demo.prenotazioni.opencontent.it/api/booking/v1/sala_pubblica/booking \
@@ -72,7 +72,7 @@ curl --request GET \
   --header 'x-booking-user: 6778' 
 ```
 
-### Response
+#### Response
 ```
 {
 	"query": "subrequest = 0 and raw[extra_booking_users_lk] in [6778] classes [prenotazione_sala] sort [published=>desc]",
