@@ -22,6 +22,8 @@
 # Risorse
 Tutte le risorse utilizzano il **JSON** come formato di richiesta e di risposta e richiedono autenticazione **Basic Auth**
 
+Per effettuare richieste a nome di altri utenti vedi [il paragrafo dedicato](/OpencontentCoop/openpa_booking/wiki/API-per-la-gestione-di-utenti#richieste-alle-api-a-nome-di-un-altro-utente)
+
 ## Elenco sale
 Restituisce l'elenco delle sale pubbliche e delle attrezzature presenti nel sistema su cui è possibile effettuare una prenotazione
 #### `GET /api/booking/v1/sala_pubblica/locations`
