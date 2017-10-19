@@ -44,7 +44,7 @@ Se l'utente loggato con Basic Auth ha i permessi di 'api super user' e esiste l'
 
 Ad esempio:
 
-Autenticato come super user richiedo le informazioni sull'utente 'demo_utilizzatore@opencontent.it':
+#### 1) Autenticato come super user, richiedo le informazioni sull'utente 'demo_utilizzatore@opencontent.it':
 
 #### Request
 ```
@@ -62,7 +62,7 @@ curl --request GET \
 }
 ```
 
-Autenticato come super user richiedo **a nome di 'demo_utilizzatore@opencontent.it' di cui ho ricavato l'id nella richiesta precedente** la lista delle prenotazioni:
+#### 2) Autenticato come super user, richiedo a nome di 'demo_utilizzatore@opencontent.it' (di cui ho ricavato l'id nella richiesta precedente) la lista delle prenotazioni:
 
 ### Request
 ```
