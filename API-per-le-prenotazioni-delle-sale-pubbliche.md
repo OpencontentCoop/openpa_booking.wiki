@@ -45,12 +45,15 @@ Restituisce un oggetto [Location](#location) o un [ErrorMessage](#errormessage)
 
 ## Elenco sale disponibili per giorno (dalle ore alle ore)
 Restituisce le sale e le attrezzature che nel periodo indicato non hanno prenotazioni in stato `booking.confermato`
-#### `GET /api/booking/v1/sala_pubblica/locations/availability/$Day/$From/$To`
+#### `GET /api/booking/v1/sala_pubblica/locations/availability/$Day/$From/$To[?LocationId=6719&Destination=dibattiti&NumberOfPlaces=2]`
 | Parametro | Descrizione |
 |---|---|
 | `$Day` | Giorno in formato `Y-n-j` (_esempio: 2017-10-11_) |
 | `$From` | Ora in formato `H:i` (_esempio: 16:30_) |
 | `$Day` | Ora in formato `H:i` (_esempio: 18:30_) |
+| `?LocationId` | integer Location Id (_esempio: 6719_) |
+| `?Destination` | string Testo da cercare in destinazione d'uso (_esempio: dibattiti_) |
+| `?NumberOfPlaces` | integer Valore range numero posti: 1 = da 0 a 100, 2 = da 100 a 300, 3 = da 300 a 400, 4 = da 400 in su (_esempio: 1_) |
 
 Restituisce un oggetto [AvailabilityResult](#availabilityresult) o un [ErrorMessage](#errormessage)
 
